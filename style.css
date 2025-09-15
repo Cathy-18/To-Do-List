@@ -1,0 +1,19 @@
+/* Custom styling */
+body {
+  background: linear-gradient(to right, #4d1010, #291a5f);
+}
+
+.card {
+  border-radius: 15px;
+}
+
+#taskList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: rgb(102, 26, 26);
+}
